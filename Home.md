@@ -1,3 +1,4 @@
-Welcome to the Awesome-Birds wiki!
+### Welcome to the Awesome-Birds wiki!
 
---- This website is given the information about different birds of different country.
+* This website is given the information about different birds of different country.
+
